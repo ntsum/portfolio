@@ -1,0 +1,32 @@
+site_name: Technical Writer & Documentation Strategist
+site_description: Portfolio of Mary Sabol Technical Writer, Knowledge Manager, and Product Operations professional.
+theme:
+  name: material
+  icon:
+    logo: material/file-document-multiple
+  palette:
+    scheme: default
+    primary: teal
+    accent: teal
+  font:
+    text: DM Sans
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.top
+    - toc.follow
+
+nav:
+  - Home: index.md
+
+  - Work Samples:
+      - Webhooks Troubleshooting: samples/recharge-webhooks.md
+      - Concierge SMS: samples/concierge-sms.md
+      - Writing Assessment: samples/skio-assessment.md
+      - Surprise & Delight Rules: samples/skio-surprise-delight.md
+      - Discount Use Cases: samples/recharge-discounts.md
+
+
+  - Resume: resume.md
+markdown_extensions:
+  - attr_list
